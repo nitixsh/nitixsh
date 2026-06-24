@@ -13,7 +13,7 @@
 - 💻 Interested in **Web Development, AI/ML, Python, and Open Source**
 - 🚀 Looking for **Software Engineer / Frontend / React / Python opportunities**
 - 📍 Based in **Mumbai, India**
-- 📫 Reach me at: **your-email@example.com**
+- 📫 Reach me at: **Linkedin**
 
 ---
 
@@ -54,7 +54,7 @@
 ## 📌 Projects
 
 ### 🔹 RetinaVision
-AI-based eye disease / blindness detection system using deep learning and retinal image analysis.
+AI-based eye disease/blindness detection system using deep learning and retinal image analysis.
 
 ### 🔹 MetaScrub
 Metadata removal tool for images and videos to improve privacy and security.
@@ -89,7 +89,7 @@ Frontend projects focused on building responsive and user-friendly web applicati
 ## 🤝 Connect with Me
 
 <p align="left">
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN/" target="blank">LinkedIn</a> •
+<a href="https://www.linkedin.com/in/nitish-jha-a32aa3235" target="blank">LinkedIn</a> •
 <a href="https://github.com/nitixsh" target="blank">GitHub</a>
 </p>
 
