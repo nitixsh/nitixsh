@@ -1,10 +1,6 @@
 <h1 align="center">Hi 👋, I'm Nitish Jha</h1>
 <h3 align="center">Fresher Software Engineer | React Developer | Python & AI/ML Enthusiast</h3>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=nitixsh&label=Profile%20views&color=0e75b6&style=flat" alt="nitixsh" />
-</p>
-
 ---
 
 ## 👨‍💻 About Me
